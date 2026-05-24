@@ -1,6 +1,6 @@
-# Mac OS 9 Website Template
+# mac os9 website template
 
-A personal-website template styled after the Mac OS 9 desktop — draggable, resizable windows; a striped title-bar dock; the Chicago/Geneva/Monaco bitmap fonts; and three default apps (About Me, Blog, Terminal).
+here is my old personal website template for anyone who wants to use it
 
 Built with Next.js 15 (App Router) + React 18 + Tailwind CSS.
 
